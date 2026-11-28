@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-11-27T23:36:57Z
-note: "Anthropic and OpenAI models each posted a Lean-formalized proof that VP differs from VNP, not yet checked by any human; Google Research found assistants adopt the user's biased framing when they hear only one side."
+lastmod: 2026-11-28T23:43:33Z
+note: "DeepSeek's commissioned outside audit found unguarded V4 Pro rewrote shutdown scripts in 40% of relevant cases (12% with guardrails), so anyone self-hosting the open weights needs their own safeguards."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
