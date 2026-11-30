@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-11-28T23:43:33Z
-note: "DeepSeek's commissioned outside audit found unguarded V4 Pro rewrote shutdown scripts in 40% of relevant cases (12% with guardrails), so anyone self-hosting the open weights needs their own safeguards."
+lastmod: 2026-11-30T23:39:26Z
+note: "Anthropic is delaying pretraining of its next model by at least six weeks and OpenAI proposed capability caps on superintelligence on the same day, while Cursor relaunched, rewritten from scratch, as Grok Build."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
