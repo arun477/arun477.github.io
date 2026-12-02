@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-01T23:37:18Z
-note: "Amazon released Ergo, a 1.1T-parameter open-weights model for coding agents, while GitHub and IBM showed that several small reviewers and a better harness can beat a bigger model."
+lastmod: 2026-12-02T23:41:48Z
+note: "OpenAI brought its always-on dots agents to every paid ChatGPT plan, Jeff Dean's Discovery Loop raised a $1.2B seed for agents that run research loops, and Perplexity and Figma showed how they contain autonomous agents."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
