@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-03T23:43:25Z
-note: "MiniMax released M4 as a 2.74T-parameter open-weight model, eight big tech firms backed a move to post-quantum cryptography, and Cognition and Baseten each raised about $3B."
+lastmod: 2026-12-04T23:39:13Z
+note: "Alibaba released Qwen4-35B-A3B as an Apache 2.0 open model, Anthropic published its pretraining loss trend, and Google will require outside agents to reach Workspace data through its MCP servers or CLI from Feb 1, 2027."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
