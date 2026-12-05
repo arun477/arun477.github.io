@@ -1,8 +1,10 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-04T23:39:13Z
-note: "Alibaba released Qwen4-35B-A3B as an Apache 2.0 open model, Anthropic published its pretraining loss trend, and Google will require outside agents to reach Workspace data through its MCP servers or CLI from Feb 1, 2027."
+lastmod: 2026-12-05T23:41:22Z
+note: "Anthropic and OpenAI say unreleased models found long-standing weaknesses in widely used cryptography; NIST post-quantum algorithms are unaffected, and both labs are moving their own post-quantum migration up to the first half of 2027."
+pins:
+  - "https://www.anthropic.com/news/joint-statement-cryptography"
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
