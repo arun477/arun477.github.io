@@ -1,12 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-06T23:42:40Z
-note: "A quiet weekend: OpenAI claims an internal model disproved the smooth 4D Poincaré conjecture, still unverified, and Chrome set March 15, 2027 to stop trusting P-256 CA keys, days after the labs' cryptography warning."
-pins:
-  - "https://www.anthropic.com/news/joint-statement-cryptography"
-hide:
-  - "https://www.covenant.com/"
+lastmod: 2026-12-07T23:38:46Z
+note: "Meta took its Muse agent to all 27 EU countries and gave it a $299 pocket device, while Meta, Ramp and Perplexity showed agents doing real infrastructure, browser and security work."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
