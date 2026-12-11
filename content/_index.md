@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-10T23:38:44Z
-note: "Anthropic opened its proactive Claude Duet agent to all paid plans, GitHub traced its May breach to a poisoned VS Code extension, and Cloudflare reports agents now create up to 750,000 Git repos a day."
+lastmod: 2026-12-11T23:38:33Z
+note: "OpenAI released GPT-6.3 Astra for coding and agentic work, Anthropic raised its misalignment and automated AI R&D risk ratings, and Claude Managed Agents reached Amazon Bedrock in preview."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
