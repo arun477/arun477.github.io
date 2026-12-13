@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-11T23:38:33Z
-note: "OpenAI released GPT-6.3 Astra for coding and agentic work, Anthropic raised its misalignment and automated AI R&D risk ratings, and Claude Managed Agents reached Amazon Bedrock in preview."
+lastmod: 2026-12-13T23:43:47Z
+note: "A quiet weekend for launches; the reads worth your time cover how GPT-6.3 Astra makes video and 3D with code, why agent-written code is moving to Rust, and how LangChain cut its agent's cost by 42%."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
