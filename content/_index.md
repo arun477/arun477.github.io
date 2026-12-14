@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-13T23:43:47Z
-note: "A quiet weekend for launches; the reads worth your time cover how GPT-6.3 Astra makes video and 3D with code, why agent-written code is moving to Rust, and how LangChain cut its agent's cost by 42%."
+lastmod: 2026-12-14T23:36:17Z
+note: "Agents lead the day: OpenAI's Skydive brings fast, voice-driven computer use to ChatGPT and Codex, Gemini turns into one proactive agent thread, and DeepSeek's open-weight V4.1-Flash targets agent and computer-use tasks."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
