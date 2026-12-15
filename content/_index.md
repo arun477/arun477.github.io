@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-14T23:36:17Z
-note: "Agents lead the day: OpenAI's Skydive brings fast, voice-driven computer use to ChatGPT and Codex, Gemini turns into one proactive agent thread, and DeepSeek's open-weight V4.1-Flash targets agent and computer-use tasks."
+lastmod: 2026-12-15T23:37:43Z
+note: "Agents at work: Anthropic shares data on researchers running up to 10 agents at once, Sakana open-sources its Sakana Code coding agent, and OpenAI shows GPT-6 Cyber adapting a live exploit as it runs."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
