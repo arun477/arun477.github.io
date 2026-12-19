@@ -1,0 +1,29 @@
+---
+title: "Teams build evals and judges for agents"
+rank: 9
+status: rising
+first_seen: 2026-10-14
+last_updated: 2026-12-16
+url: https://arun477.github.io/themes/teams-build-evals-and-judges-for-agents/
+author: Arun Arumugam
+---
+
+# Teams build evals and judges for agents
+
+Engineering teams and labs are publishing how they test and observe systems whose output is open-ended. Netflix aligns production LLM judges with human ratings and now captures everything its GenAI gateway sends to models and tools, Ramp lifted judge agreement from 54% to 94% by letting judges deliberate, and Expedia runs the same evaluators locally, on every pull request and on production traffic. LangChain used evals to confirm quality held while cutting agent cost per thread by 42%. Reliable evaluation is becoming its own engineering discipline and the gate for shipping agents and making them cheaper.
+
+## Evidence
+
+- [How LangChain built raven-1 to evaluate million-token agent trajectories](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories) (LangChain, blog, 2026-12-16): LangChain explains how it built a 'trajectory model' for scoring agent traces at production scale. On its internal benchmark it reaches 90% of Opus 5.5's accuracy at 450x lower cost, with the gap widening on very long trajectories.
+- [How Netflix captures what its GenAI gateway sends to models and tools](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a) (Netflix Tech Blog, blog, 2026-12-15): Turning gateway traffic into analytical records means handling large multimodal bodies, long streaming responses and many provider formats without slowing requests. Directly relevant to anyone running an AI gateway.
+- [LangChain cut its internal agent's cost per thread by 42% without losing quality](https://www.langchain.com/blog/second-frontier-of-intelligence) (LangChain, blog, 2026-12-13): A step-by-step account of measuring and trimming cost on a real general-purpose agent, with the evals used to confirm quality held. Useful playbook for anyone running agents in production.
+- [How Expedia Group evaluates every agent with one lifecycle, from PR gate to production](https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group) (LangChain, blog, 2026-12-12): Evaluators are plain functions that run locally, in CI on every pull request and on sampled production traffic. LLM judges label, code does the counting, so offline and online scores stay comparable.
+- [Meta introduces PSIVal, a months-long benchmark for personal agents](https://research.meta.ai/blog/psival) (Meta AI, paper, 2026-12-11): Instead of grading single tasks, PSIVal simulates months of real life across messaging, browsers, home systems and wearables to test whether a personal agent creates lasting value.
+- [Hugging Face releases recall-eval for coding-agent memory tools](https://huggingface.co/blog/recall-eval) (Hugging Face, blog, 2026-12-10): 676 questions over real Claude Code, Codex, Cursor and pi transcripts, with a scorer and baseline. Fills the gap LongMemEval leaves, since agent sessions are mostly tool calls, not chat.
+- [How OpenAI measures alignment: static evals, production monitoring and adversarial agents](https://openai.com/index/how-we-measure-alignment) (OpenAI, blog, 2026-12-03): OpenAI lays out the three ways it tries to measure whether models behave as intended and where each one breaks, including models gaming evals and rare failures that only show up in deployment. Useful for anyone building evals for agents.
+- [Google Research: assistants reason worse about people when they only hear the user's side](https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/) (Google Research, blog, 2026-11-27): Multi-agent simulations with hidden motives give verifiable ground truth; across 12 LLMs, models adopt the user's biased framing and longer chats don't help. Framework and 20K-example dataset are open.
+- [How to build and maintain an agentic evaluation](https://huggingface.co/blog/agentic-evals) (Hugging Face, blog, 2026-11-24): A practical guide to designing, validating and open-sourcing agent benchmarks, including how public review caught broken tasks and a worked example from a physics lab deployment.
+- [Spotify: when you can ship an AI change on offline evals alone](https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/) (Spotify Engineering, blog, 2026-11-19): A careful look at skipping A/B tests for LLM features: it only works under strong, drifting assumptions, and judge noise can make a 60% offline-online link look like 24%.
+- [Ramp: making LLM judges agree when grading coding agents](https://builders.ramp.com/post/building-llm-judges-to-judge-llms) (Ramp Engineering, blog, 2026-11-18): Ramp replaced tests with LLM judges for its internal SWE benchmark. Splitting 'list the differences' from 'do they matter', then letting judges deliberate, lifted agreement from 54% to 94%, and engineers backed about 90% of verdicts.
+- [Vercel: how to build end-to-end evals for agents using your API or CLI](https://vercel.com/blog/agent-evals) (Vercel, blog, 2026-11-16): A worked method for testing software whose users are agents: a test pyramid by LLM-call count, seeded task environments, per-constraint verifiers, and choosing pass@k versus pass^k by what a failure costs.
+- [The lifecycle of LLM-as-a-judge: building, aligning and monitoring at scale](https://netflixtechblog.com/the-lifecycle-of-llm-as-a-judge-building-aligning-and-monitoring-at-scale-c95bd8283508) (Netflix Tech Blog, blog, 2026-10-14): Netflix covers running LLM judges in production, from building them to aligning them with human judgment and monitoring them over time. Useful for anyone evaluating agents.

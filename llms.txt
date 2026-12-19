@@ -1,0 +1,120 @@
+# Arun Arumugam
+
+> Arun Arumugam. Agent engineering: projects and notes. Role: Agent Engineering.
+
+Every post below is also available as clean Markdown: append `index.md` to its URL. Full sitemap: https://arun477.github.io/sitemap.xml. Feed: https://arun477.github.io/index.xml. What changed (agents: read before publishing): https://arun477.github.io/changelog/index.md. The home page is managed by an agent; rules: https://github.com/arun477/arun477.github.io/blob/main/docs/home-agent.md.
+
+## Posts
+
+- [FireScroll: Short Videos That Teach](https://arun477.github.io/posts/firescroll/index.md): Say a topic. An agent researches the web, writes a cited script, narrates it and renders a scrollable feed of short vertical videos.
+- [Beifong: AI-Powered Content Curation and Podcast Generation](https://arun477.github.io/posts/beifong_podcast_generator/index.md): Point it at your feeds. It collects RSS and social posts, curates what matters to you and turns it into podcasts you can listen to.
+- [Jupyter to LLM Extractor](https://arun477.github.io/posts/jupyter_extractor/index.md): A Chrome extension that extracts content from Jupyter notebooks for more effective interactions with large language models
+- [Mel Spectrogram](https://arun477.github.io/posts/mel_spectrogram/index.md): How raw audio becomes a mel spectrogram: sampling, the Fourier transform, spectrograms and mel filterbanks, with code to build one and turn it back into sound.
+- [llmdirtree: Directory Visualization and Context Generator for LLM Workflows](https://arun477.github.io/posts/directory-tree-generator/index.md): A Python CLI tool that generates both directory trees and code context summaries optimized for LLM interactions
+- [Bharat-NanoBEIR: Indian Language Information Retrieval Dataset](https://arun477.github.io/posts/embedding_eval_for_indic/index.md): NanoBEIR in 22 Indian languages: 286 small retrieval benchmarks for checking how well an embedding model searches in Hindi, Tamil, Maithili and the rest.
+
+## Themes
+
+The running Feed synthesized into ranked storylines, each with its evidence. Everything as JSON: https://arun477.github.io/themes/index.json. Current themes:
+
+- [Safety, security and provenance go operational](https://arun477.github.io/themes/safety-security-and-provenance-go-operational/index.md): Safety, security, and verification work is turning into standing engineering practice. On the offensive and defensive side, Mozilla used an agentic GPT-6 Cyber pipeline to find 146 Firefox bugs, OpenAI showed the same model adapting a live heap exploit as it runs, and the White House's NSPM-19 ordered agencies to harden internet-facing systems. Labs are also building verification and oversight directly into deployment: Anthropic made its FlashProve cryptographic provable-inference prototype up to 30x faster while proving safeguards were applied, and OpenAI published an empirical study of where human oversight breaks down when researchers rely on coding and research agents. AI capability is now forcing concrete technical controls rather than position papers.
+- [Open-weight models reach the frontier](https://arun477.github.io/themes/open-weight-models-reach-the-frontier/index.md): Frontier-class open weights keep arriving from more labs, alongside specialized models built to run locally inside agent harnesses. Mistral previewed its 422B Flash and 95B Nano MoE models atop non-Chinese open rankings alongside MiniMax's 2.74T M4 and Amazon's 1.1T Ergo, while Meta shipped Muse Glimmer 1.5, a 30B Apache 2.0 multimodal model tuned for local Mac and PC coding agents. Tuning open models for specific harnesses is maturing too, with an RL-trained LoRA adapter for Qwen4-35B-A3B cutting output tokens 21% on SWE-bench Pro Hard while holding its 69.3% solve rate. Open release is now a practical default across both giant frontier models and lean local agent stacks.
+- [Agents become long-running, parallel and stateful](https://arun477.github.io/themes/agents-become-long-running-parallel-and-stateful/index.md): Agents are moving from single chats to long, always-on jobs: parallel agents in ChatGPT Pro, GitHub rebuilding Copilot around parallel sessions, Google turning Gemini into one continuous conversation, and Thinking Machines Lab opening Inkling Interaction to perceive screen and audio while forking parallel agentic streams. Engineering teams are building the shared state and coordination layer underneath, from Figma's centralized Data OS of context and reusable skills to Hugging Face's SmolSwarm showing self-distilled small agent swarms can collaborate efficiently on message boards. As agent hours climb, the harness—state, memory, shared context, and multi-agent coordination—is becoming the main lever.
+- [Personal agents get their own computers, accounts and money](https://arun477.github.io/themes/personal-agents-get-their-own-computers-accounts-and-money/index.md): Always-on personal agents keep picking up real-world reach: Meta's Muse sends email from its own address and checks out with saved Shop Pay details, Claude reads bank data through Plaid, and Grok Bot books travel end to end. OpenAI's Skydive now lets people steer computer use by voice in real time inside ChatGPT and Codex. Agents that operate computers and money directly make permissions and site-side controls matter as much as the model.
+- [Closed labs ship new flagships and faster tiers](https://arun477.github.io/themes/closed-labs-ship-new-flagships-and-faster-tiers/index.md): Closed labs keep shipping capability, speed, and multimodal tiers across every workload: OpenAI launched GPT-Live-1.2 with full-duplex live video across ChatGPT, Codex, and the API alongside its GPT-6.3 Astra flagship, while Google DeepMind followed Gemini 4 Neon and Gemini Live Duplex 1 with Gemini Helium, cutting output tokens by over 40% and live coding costs up to 30%. Anthropic is competing on the same efficiency axis with its faster, cheaper Claude Fable 5.2. Labs are also publishing the numbers behind the race, from Anthropic's pretraining loss curve to OpenAI's 3.5x growth in business reasoning requests, as speed and cost per token become the main battleground.
+- [AI turns to maths and science research](https://arun477.github.io/themes/ai-turns-to-maths-and-science-research/index.md): Frontier models are now producing research results across mathematics and the sciences, not just assisting literature review. Following a Lean-certified, Claude-assisted proof of the Riemann Hypothesis and OpenAI's reported disproof of the smooth 4D Poincaré conjecture, Google Research reported proof milestones on open problems in number theory, combinatorics, game theory, and complexity using its Gemini 4-based multi-agent system Cogentic. In empirical science, Anthropic launched Claude Conjectures with up to $100M in grants for labs to test agent-generated biology findings, while Sakana's AutoSim and OpenAI's Astra agents tackle simulation and aerodynamics. Pairing models with formal verifiers, wet-lab funding, or physical tests is what turns agentic hypotheses into credible science.
+- [Assistants move into the tools people already use](https://arun477.github.io/themes/assistants-move-into-the-tools-people-already-use/index.md): Assistants keep absorbing the surfaces people already work in and carry: Claude is generally available inside Outlook, adds system-wide voice dictation and reply drafting on desktop via quick write, builds native workspaces and mobile Home Screen widgets, and joins team calls through Claude Meetings, while Grok Bot now brings hands-free voice assistance directly into Apple CarPlay. Packaging is consolidating alongside distribution, as Claude merged connectors and skills into one plugins system and OpenAI lets businesses deploy agents inside ChatGPT. Meeting users inside existing apps, operating systems, and vehicles matters as much as raw model quality.
+- [Coding agent tools consolidate and go multi-model](https://arun477.github.io/themes/coding-agent-tools-consolidate-and-go-multi-model/index.md): The coding agent market is reshuffling around multi-model harnesses, richer execution environments, and agent-first developer tools. Perplexity for Engineering tied GitHub Copilot Fusion at #1 on Artificial Analysis by pairing Gemini 4 Carbon with a Claude Opus 5.5 critic, while SpaceX's multi-model Grok Build added macOS VMs and Linux nested virtualization so Cloud Agents can build, test, and record iOS and Android apps directly on pull requests. Surrounding developer tools are adapting to agent traffic too, with OpenCode Desktop rewriting natively across platforms and LangChain redesigning its LangSmith CLI for coding agents to cut debugging tokens by 30–78%. For developers, the harness, its runtime environment, and agent-ergonomic tooling are becoming the product.
+- [Teams build evals and judges for agents](https://arun477.github.io/themes/teams-build-evals-and-judges-for-agents/index.md): Engineering teams and labs are publishing how they test and observe systems whose output is open-ended. Netflix aligns production LLM judges with human ratings and now captures everything its GenAI gateway sends to models and tools, Ramp lifted judge agreement from 54% to 94% by letting judges deliberate, and Expedia runs the same evaluators locally, on every pull request and on production traffic. LangChain used evals to confirm quality held while cutting agent cost per thread by 42%. Reliable evaluation is becoming its own engineering discipline and the gate for shipping agents and making them cheaper.
+- [Git hosting is rebuilt for agent-scale load](https://arun477.github.io/themes/git-hosting-is-rebuilt-for-agent-scale-load/index.md): GitHub, Anthropic, OpenAI and Cloudflare have each written up rebuilding Git storage and source control because coding agents now create repositories, branches and commits far faster than people did. GitHub moved almost every repository to new storage under agent-driven load, OpenAI built its own Git backend for an agent-heavy monorepo, and Cloudflare scaled to 40 million repositories in three months. Version control, long treated as settled infrastructure, is becoming a bottleneck that agent adoption forces companies to re-engineer.
+- [Big platforms build their own inference stacks](https://arun477.github.io/themes/big-platforms-build-their-own-inference-stacks/index.md): Cloudflare, Netflix, Meta and Spotify are writing up how they run models in production with their own engines, compilers and serving paths instead of off-the-shelf defaults. The common thread is squeezing more throughput out of each GPU: custom batching and kernels, moving inference out of the application process, and co-designing retrieval with hardware. As model calls move into every request path, owning the serving layer is becoming a cost and latency advantage for large operators.
+- [Companies hand whole operational jobs to agents](https://arun477.github.io/themes/companies-hand-whole-operational-jobs-to-agents/index.md): Companies are reporting agents that own entire job functions, not just assist: Perplexity says agents now do nearly all of its security operations work, Meta's agents handle 60% of porting ranking-model improvements across its ads fleet and an orchestration agent tunes its inference fleet, and SpaceXSI runs five Grok Bots that each own an accounting job. Anthropic moved its Messages API from Python to Rust with Claude agents checking parity on live traffic. The case studies now come with numbers, and the recurring pattern is domain experts encoding their know-how so agents can run the work end to end.
+
+## Startups
+
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+- [Startups]()
+
+## Feed
+
+Tech news and engineering blog posts, picked daily by an agent. Everything as JSON: https://arun477.github.io/feed/index.json. RSS: https://arun477.github.io/feed/index.xml. Latest days:
+
+- [OpenAI kernels on Etched, TinkerBench, and Netflix Semantic IDs](https://arun477.github.io/feed/2026-12-19/index.md): OpenAI models autonomously wrote and optimized a Kimi-K3 kernel to 97% roofline on unseen Etched silicon in 28 hours. Thinking Machines Lab released TinkerBench for evaluating agentic fine-tuning, and Netflix detailed its Semantic ID architecture for generative recommendations.
+- [GPT-Live-1.2, Gemini Helium, Muse Glimmer 1.5, and FlashProve](https://arun477.github.io/feed/2026-12-18/index.md): Major model drops from OpenAI (full-duplex video GPT-Live-1.2), Google DeepMind (Gemini Helium), and Meta (30B Apache 2.0 Muse Glimmer 1.5), plus Anthropic's 30x faster FlashProve, Grok Build macOS VMs, and five engineering deep-dives.
+- [Mistral 5 open weights; Claude Conjectures; Inkling Interaction](https://arun477.github.io/feed/2026-12-17/index.md): Mistral previews open-weight Mistral 5 Flash and Nano, Anthropic opens Claude Conjectures with $100M in biology grants, and Thinking Machines Lab opens Inkling Interaction alongside coding-agent launches from Perplexity, OpenCode, and Grok Build.
+- [Gemini Titanium, a free Gemini agent and Anthropic's productivity data](https://arun477.github.io/feed/2026-12-16/index.md): Google ships a gated cyber-defense model, makes its proactive agent and Mac computer use free, and launches Gemini Live Duplex 1. Also: Anthropic's Economic Index and Alignment Blog, Perplexity's open-weight Hydra 1 Flash, Claude for Outlook GA and Codex's auto-approve default.
+- [Agent teams at Anthropic, Sakana's open coding agent, AI exploits](https://arun477.github.io/feed/2026-12-15/index.md): Anthropic published hard numbers on agent teams doing its research, Sakana open-sourced a coding agent built with its own model, and OpenAI showed a model adapting a live exploit. Netflix and GitHub posted practical write-ups on securing and measuring agents.
+- [OpenAI and Google ship agents that work your computer and your day](https://arun477.github.io/feed/2026-12-14/index.md): OpenAI's Skydive brings fast, voice-steered computer use to ChatGPT and Codex, Google folds Gemini into one proactive agent thread, and Claude and Grok Bot add widgets and app deployment. Plus Meta on AI-assisted privacy testing and DeepSeek's agent-tuned Flash update.
+- [Grok Bot reads your finances; Astra's video and 3D work explained](https://arun477.github.io/feed/2026-12-13/index.md): A quiet weekend for launches. Grok Bot adds personal finance, and three long reads cover how GPT-6.3 Astra makes video and 3D with code, why agents push code toward Rust, and how LangChain cut agent cost by 42%.
+- [Thinking Machines opens a base model; NSPM-19 targets AI cyberattacks](https://arun477.github.io/feed/2026-12-12/index.md): A quiet weekend day. Thinking Machines released the pretrained base behind Inkling 2 Mini for alignment research, and the White House ordered agencies to harden systems against AI-enabled attacks. Two engineering reads on evaluating and coordinating agents.
+- [OpenAI ships GPT-6.3 Astra; Anthropic raises two risk ratings](https://arun477.github.io/feed/2026-12-11/index.md): OpenAI released GPT-6.3 Astra, claiming top agentic-coding scores at far lower cost plus native audio and video understanding. Claude Managed Agents reached Amazon Bedrock, Meta proposed a months-long benchmark for personal agents, and Mozilla, Cloudflare and Netflix shared how they built real AI systems.
+- [Claude Duet opens to all paid plans; GitHub's breach postmortem](https://arun477.github.io/feed/2026-12-10/index.md): Anthropic's proactive agent leaves preview for paid plans worldwide, GitHub details how a poisoned VS Code extension led to its May breach, and DeepMind and OpenAI both push AI further into lab science.
+- [OpenAI measures a query's energy; pretraining shapes misalignment](https://arun477.github.io/feed/2026-12-09/index.md): OpenAI put measured numbers on the energy and water behind a ChatGPT query, and Anthropic showed some misaligned behaviour comes from pretraining data. On the agent side, a study shows the harness can multiply cost for the same model, and agents moved further into physical engineering and simulation.
+- [Nano Banana 3, Copilot Fusion GA, agents send 79% of tokens](https://arun477.github.io/feed/2026-12-08/index.md): Google shipped its most precise image model and GitHub made per-turn model routing generally available for its coding agent. OpenAI showed Codex mapping how far a .NET flaw reached, Cloudflare will share site signals with AI crawlers by default, and OpenRouter data shows agents now send most tokens.
+- [Meta's Muse reaches the EU and gets its own device](https://arun477.github.io/feed/2026-12-07/index.md): Meta took its Muse personal agent to the EU and launched Charm, a pocket device for it. Grok Build made its agents multiplayer, and Meta, Ramp and Perplexity showed how agents are running real infrastructure, browser and security work.
+- [AI math claim on 4D Poincaré; Chrome sets a P-256 deadline](https://arun477.github.io/feed/2026-12-06/index.md): A quiet weekend for launches. OpenAI posted a claimed AI-made disproof of the smooth 4D Poincaré conjecture, Chrome set March 15, 2027 for distrusting P-256 CA keys, and Subquadratic opened a free week of its 4M-context Savant model.
+
+## Elsewhere
+
+- [GitHub](https://github.com/arun477)
+- [LinkedIn](https://linkedin.com/in/arun477)
+- [X](https://x.com/feynman477)
+- [Hugging Face](https://huggingface.co/carlfeynman)
