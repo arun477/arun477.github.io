@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-19T23:45:52Z
-note: "OpenAI models write a 97%-roofline Kimi-K3 kernel on Etched silicon in 28 hours, while Thinking Machines Lab's TinkerBench and Google Research's Model Specializer advance autonomous agentic fine-tuning."
+lastmod: 2026-12-20T23:43:30Z
+note: "Anthropic will block external LLM pretraining research starting with its next Opus model, Prime Intellect open-sources INTELLECT-4 (284B recursive LM), and OpenAI posts AI-generated preprints claiming the BSD rank conjecture."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
