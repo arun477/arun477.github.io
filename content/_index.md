@@ -1,8 +1,8 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-20T23:43:30Z
-note: "Anthropic will block external LLM pretraining research starting with its next Opus model, Prime Intellect open-sources INTELLECT-4 (284B recursive LM), and OpenAI posts AI-generated preprints claiming the BSD rank conjecture."
+lastmod: 2026-12-21T23:39:41Z
+note: "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, OpenAI debuts its Voyager program with frontier model GPT-Ada, Mistral previews the Voxtral 3.1 audio family, and Earendil opens Pi Roam's public alpha."
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
