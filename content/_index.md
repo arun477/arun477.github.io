@@ -1,8 +1,10 @@
 ---
 title: "Arun Arumugam"
 date: 2026-01-01
-lastmod: 2026-12-21T23:39:41Z
-note: "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, OpenAI debuts its Voyager program with frontier model GPT-Ada, Mistral previews the Voxtral 3.1 audio family, and Earendil opens Pi Roam's public alpha."
+lastmod: 2026-12-22T23:39:08Z
+note: "JFrog uncovered ~10,000 malicious agent skills on skills.sh; audit installed skills. Also today: Moonshot's Kimi K3.2 Flash, Anthropic's 14-day self-improvement pause and R&D agent data, micro1 acquiring OpenHands, and OpenAI's GPT-6.2 Cyber expansion."
+pins:
+  - "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
 role: "Agent Engineering"
 links:
   - { name: "GitHub", url: "https://github.com/arun477" }
